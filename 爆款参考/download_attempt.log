@@ -1,0 +1,22 @@
+# Download attempt log - 2026-06-11
+
+Tried to access Meta/Atria/S3-style resources from the container. External HTTPS is blocked by the environment proxy.
+
+Command: curl -I -L --max-time 20 https://www.facebook.com/ads/library/
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (56) CONNECT tunnel failed, response 403
+HTTP/1.1 403 Forbidden
+content-length: 9
+content-type: text/plain
+date: Thu, 11 Jun 2026 04:18:27 GMT
+server: envoy
+connection: close
+
+
+Command: curl -L --max-time 20 https://www.tryatria.com/ads/meta/popilush-ads
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (56) CONNECT tunnel failed, response 403
