@@ -1,0 +1,126 @@
+[
+  {
+    "brand": "Halara",
+    "endpoint": "http://localhost:41595/api/item/addBookmark",
+    "payload": {
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=video&q=halara%20plus%20size%20try%20on&search_type=keyword_unordered",
+      "name": "Meta plus-size UGC try-on lead - Halara",
+      "tags": [
+        "meta",
+        "plus-size",
+        "womenswear",
+        "ugc",
+        "try-on",
+        "on-body",
+        "欧美女性",
+        "halara",
+        "2025-2026"
+      ],
+      "annotation": "Meta Ad Library lead for 2025–2026 plus-size womenswear UGC try-on ads.\nBrand: Halara\nQuery: halara plus size try on\nVerification needed: Screen for UGC on-body try-on clips featuring curvy/plus-size women; choose creatives where Meta shows 5+ active variants/copies or repeated near-identical cuts.",
+      "modificationTime": 1781150250016
+    },
+    "dry_run": false,
+    "status": "error",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "brand": "SHEIN Curve",
+    "endpoint": "http://localhost:41595/api/item/addBookmark",
+    "payload": {
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=video&q=SHEIN%20Curve%20plus%20size%20try%20on&search_type=keyword_unordered",
+      "name": "Meta plus-size UGC try-on lead - SHEIN Curve",
+      "tags": [
+        "meta",
+        "plus-size",
+        "womenswear",
+        "ugc",
+        "try-on",
+        "on-body",
+        "欧美女性",
+        "shein",
+        "curve",
+        "2025-2026",
+        "shein-curve"
+      ],
+      "annotation": "Meta Ad Library lead for 2025–2026 plus-size womenswear UGC try-on ads.\nBrand: SHEIN Curve\nQuery: SHEIN Curve plus size try on\nVerification needed: Screen for creator-style haul/try-on videos from SHEIN/SHEIN Curve pages; pick ads with 5+ duplicated variants and 2025/2026 start dates.",
+      "modificationTime": 1781150250027
+    },
+    "dry_run": false,
+    "status": "error",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "brand": "Torrid",
+    "endpoint": "http://localhost:41595/api/item/addBookmark",
+    "payload": {
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=video&q=Torrid%20plus%20size%20try%20on&search_type=keyword_unordered",
+      "name": "Meta plus-size UGC try-on lead - Torrid",
+      "tags": [
+        "meta",
+        "plus-size",
+        "womenswear",
+        "ugc",
+        "try-on",
+        "on-body",
+        "欧美女性",
+        "torrid",
+        "2025-2026"
+      ],
+      "annotation": "Meta Ad Library lead for 2025–2026 plus-size womenswear UGC try-on ads.\nBrand: Torrid\nQuery: Torrid plus size try on\nVerification needed: Screen for plus-size model/creator try-on videos from Torrid; prioritize ads with 5+ duplicated variants/copies and strong styling hooks.",
+      "modificationTime": 1781150250028
+    },
+    "dry_run": false,
+    "status": "error",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "brand": "Cider Curve",
+    "endpoint": "http://localhost:41595/api/item/addBookmark",
+    "payload": {
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=video&q=Cider%20Curve%20plus%20size%20try%20on&search_type=keyword_unordered",
+      "name": "Meta plus-size UGC try-on lead - Cider Curve",
+      "tags": [
+        "meta",
+        "plus-size",
+        "womenswear",
+        "ugc",
+        "try-on",
+        "on-body",
+        "欧美女性",
+        "cider",
+        "curve",
+        "2025-2026",
+        "cider-curve"
+      ],
+      "annotation": "Meta Ad Library lead for 2025–2026 plus-size womenswear UGC try-on ads.\nBrand: Cider Curve\nQuery: Cider Curve plus size try on\nVerification needed: Screen for CIDER Curve UGC try-on/haul videos; use duplicate-count/variant indicator to verify copied 5+ times.",
+      "modificationTime": 1781150250029
+    },
+    "dry_run": false,
+    "status": "error",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  {
+    "brand": "BloomChic",
+    "endpoint": "http://localhost:41595/api/item/addBookmark",
+    "payload": {
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=video&q=BloomChic%20plus%20size%20try%20on&search_type=keyword_unordered",
+      "name": "Meta plus-size UGC try-on lead - BloomChic",
+      "tags": [
+        "meta",
+        "plus-size",
+        "womenswear",
+        "ugc",
+        "try-on",
+        "on-body",
+        "欧美女性",
+        "bloomchic",
+        "2025-2026"
+      ],
+      "annotation": "Meta Ad Library lead for 2025–2026 plus-size womenswear UGC try-on ads.\nBrand: BloomChic\nQuery: BloomChic plus size try on\nVerification needed: Additional plus-size-native benchmark brand; screen for UGC on-body try-ons with 5+ repeated active variants and 2025/2026 start dates.",
+      "modificationTime": 1781150250029
+    },
+    "dry_run": false,
+    "status": "error",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  }
+]
